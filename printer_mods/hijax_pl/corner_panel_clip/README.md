@@ -14,3 +14,9 @@ as per Voron specifications:
 - Perimeters: 4 or more
 - Top/Bottom solid layers: 5 or more
 - Filament: ABS/ABS+
+
+## Model preview
+
+![Corner panel clip model preview](./cad-preview.webp)
+
+*STL mesh preview; separate parts on a studio surface, not an assembled view. Rendered from the published model files; not a print photograph.*

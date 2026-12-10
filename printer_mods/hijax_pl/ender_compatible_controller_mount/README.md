@@ -25,3 +25,9 @@ as per Voron specifications:
 - 4x M3 thermal thread inserts
 - 4x M3 8mm screws
 - 2x M5 BHCS 8mm + T-Nuts
+
+## Model preview
+
+![Controler Board adapters model preview](./cad-preview.webp)
+
+*STL mesh preview; separate parts on a studio surface, not an assembled view. Rendered from the published model files; not a print photograph.*
